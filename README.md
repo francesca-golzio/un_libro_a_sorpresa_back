@@ -14,7 +14,7 @@ Queste scelte cercano di tenere insieme diverse necessità: allinearsi agli stan
         <th colspan=2>Architettura</th>
     </tr>
     <tr>
-        <td>Due repository separate:
+        <td colspan=2>Due repository separate:
             <ul>
                 <li>SPA React, per il front-end e l'interfaccia utente/cliente</li>
                 <li>Back-office Laravel, per il gestionale e gli endpoint API</li>
